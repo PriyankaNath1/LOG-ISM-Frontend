@@ -1,0 +1,91 @@
+.account-card {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.account-avatar-row {
+  margin-bottom: 8px;
+}
+
+.avatar-large {
+  width: 64px;
+  height: 64px;
+  font-size: 22px;
+}
+
+.avatar-upload {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  color: #9ca3af;
+  cursor: pointer;
+}
+
+.avatar-upload input[type="file"] {
+  display: none;
+}
+
+.account-form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.account-actions {
+  margin-top: 6px;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.account-header-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.account-history-list {
+  margin-top: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.account-history-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #020617;
+  border: 1px solid #111827;
+}
+
+.account-history-name {
+  font-size: 14px;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  padding-right: 8px;
+}
+
+.account-history-empty {
+  margin-top: 6px;
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.danger-button {
+  margin-top: 0;
+  padding: 8px 12px;
+  border-radius: 999px;
+  border: 1px solid #b91c1c;
+  background: transparent;
+  color: #f97373;
+}
+
+.danger-button:disabled {
+  opacity: 0.6;
+}

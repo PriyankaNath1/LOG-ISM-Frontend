@@ -1,0 +1,217 @@
+.tracks-row {
+  display: flex;
+  gap: 8px;
+  align-items: stretch;
+  margin-top: 12px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+}
+
+.track-card {
+  flex: 0 0 210px;
+  max-width: 210px;
+  background: #020617;
+  border-radius: 10px;
+  border: 1px solid #1f2937;
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  overflow: hidden;
+}
+
+.track-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.track-header-actions {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.track-title {
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.track-add-plot {
+  font-size: 12px;
+  padding: 4px 10px;
+  margin-top: 0;
+}
+
+.track-reset {
+  font-size: 11px;
+  padding: 3px 8px;
+  margin-top: 0;
+  background: transparent;
+  border-radius: 999px;
+  border: 1px solid #374151;
+  color: #9ca3af;
+}
+
+.track-reset:hover {
+  border-color: #4b5563;
+  color: #e5e7eb;
+}
+
+.track-controls {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.track-plot-control {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.track-plot-control select {
+  flex: 1;
+  padding: 4px 6px;
+  border-radius: 6px;
+  border: 1px solid #374151;
+  background: #020617;
+  color: white;
+}
+
+.track-plot-control input[type="color"] {
+  width: 32px;
+  height: 28px;
+  padding: 0;
+  border-radius: 6px;
+  border: 1px solid #374151;
+  background: transparent;
+}
+
+.track-remove-plot {
+  background: transparent;
+  border: none;
+  color: #9ca3af;
+  padding: 2px 6px;
+  margin-top: 0;
+  cursor: pointer;
+}
+
+.track-remove-plot:hover {
+  color: #f87171;
+}
+
+.track-plot {
+  margin-top: 4px;
+}
+
+.track-footer {
+  margin-top: 6px;
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.track-interpret {
+  margin-top: 0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid #3b82f6;
+  background: rgba(37, 99, 235, 0.1);
+  color: #bfdbfe;
+  font-size: 12px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.track-interpret:hover:not(:disabled) {
+  background: rgba(37, 99, 235, 0.2);
+  border-color: #60a5fa;
+}
+
+.track-interpret:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.track-interpret .spinner {
+  display: inline-block;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+.track-remove {
+  margin-top: 0;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid #4b5563;
+  background: transparent;
+  color: #9ca3af;
+  font-size: 12px;
+}
+
+.track-remove:hover {
+  border-color: #f87171;
+  color: #fca5a5;
+}
+
+.track-interpretation {
+  margin-top: 8px;
+  padding: 8px 10px;
+  border-radius: 8px;
+  background: #020617;
+  border: 1px solid #1f2937;
+  max-height: 200px;
+  overflow-y: auto;
+}
+
+.track-interpretation .markdown-content {
+  font-size: 12px;
+}
+
+.track-interpretation .markdown-content ul,
+.track-interpretation .markdown-content ol {
+  margin: 4px 0;
+  padding-left: 16px;
+}
+
+.track-interpretation .markdown-content li {
+  margin: 2px 0;
+}
+
+.track-interpretation .markdown-content p {
+  margin: 4px 0;
+}
+
+.track-interpretation .markdown-content strong {
+  color: #fbbf24;
+}
+
+.track-add-card {
+  width: 44px;
+  min-width: 44px;
+  border-radius: 999px;
+  border: 1px dashed #374151;
+  background: #020617;
+  color: #9ca3af;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  font-size: 20px;
+  height: 44px;
+  align-self: center;
+}
+
+.track-add-card:hover {
+  border-color: #3b82f6;
+  color: #e5e7eb;
+}

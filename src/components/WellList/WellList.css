@@ -1,0 +1,47 @@
+.well-item {
+  padding: 8px 10px;
+  margin: 5px 0;
+  background: #111827;
+  cursor: pointer;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  transition: all 0.2s ease;
+}
+
+.well-item:hover:not(.loading) {
+  background: #1f2937;
+}
+
+.well-item.loading {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.well-item-name {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  padding-right: 6px;
+}
+
+.well-item-delete {
+  margin-top: 0;
+  padding: 2px 6px;
+  border-radius: 999px;
+  border: none;
+  background: transparent;
+  color: #9ca3af;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.well-item-delete:hover:not(:disabled) {
+  color: #f87171;
+}
+
+.well-item-delete:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
